@@ -34,12 +34,10 @@ For more information: [`gh extension install`](https://cli.github.com/manual/gh_
 ## Quick Navigation
 
 - [[Authentication]] — Bitbucket authentication options and methods
-- [[Export Command]] — Exporting repositories from Bitbucket Cloud
-- [[Migrate Command]] — Combined export and import to GitHub
-- [[Advanced Options]] — Skip commit lookups and filtering
-- [[Import with GEI]] — Importing archives using GitHub Enterprise Importer
-- [[Export Format]] — Archive structure reference
+- [[Export Command|export]] — Exporting repositories from Bitbucket Cloud
+- [[Migrate Command|migrate]] — Combined export and import to GitHub
+- [[Import with GEI|import-with-gei]] — Importing archives using GitHub Enterprise Importer
 - [[Limitations]] — Known limitations
 - [[Troubleshooting]] — Common issues and solutions
-- [[Contributing]] — How to contribute
+- [[Contribute]] — How to contribute
 - [[Security]] — Security policy
