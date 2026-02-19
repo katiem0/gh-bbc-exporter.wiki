@@ -1,5 +1,3 @@
-# gh-bbc-exporter
-
 A GitHub `gh` [CLI](https://cli.github.com/) extension for exporting Bitbucket Cloud
 repositories into a format compatible with GitHub Enterprise migrations.
 
