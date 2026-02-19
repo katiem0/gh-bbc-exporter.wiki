@@ -14,5 +14,5 @@
 - [[Troubleshooting]]
 
 ## Project
-- [[Contributing]]
+- [[Contributing|contribute]]
 - [[Security]]
